@@ -1,0 +1,48 @@
+
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI Prompt Library</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>AI Prompt Library</h1>
+    <p>나만의 AI 프롬프트를 관리하세요.</p>
+  </header>
+
+  <main>
+    <section class="add-section">
+      <h2>새 프롬프트 추가</h2>
+      <input id="title" type="text" placeholder="프롬프트 제목">
+      <select id="category">
+        <option value="study">학습</option>
+        <option value="work">업무</option>
+        <option value="coding">코딩</option>
+        <option value="other">기타</option>
+      </select>
+      <textarea id="content" placeholder="프롬프트 내용을 입력하세요."></textarea>
+      <button id="addBtn">저장하기</button>
+    </section>
+
+    <section class="list-section">
+      <h2>저장된 프롬프트</h2>
+      <input id="search" type="text" placeholder="프롬프트 검색">
+
+      <div class="filter-buttons">
+        <button class="filter-btn active" data-category="all">전체</button>
+        <button class="filter-btn" data-category="study">학습</button>
+        <button class="filter-btn" data-category="work">업무</button>
+        <button class="filter-btn" data-category="coding">코딩</button>
+        <button class="filter-btn" data-category="other">기타</button>
+      </div>
+
+      <div id="promptList"></div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
